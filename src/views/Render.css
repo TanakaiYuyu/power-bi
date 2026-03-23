@@ -1,0 +1,19 @@
+.powerbi-render {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+
+.powerbi-render__iframe-container {
+  width: 100%;
+  height: 100%;
+  transition: opacity 300ms ease-out;
+}
+
+.powerbi-render__iframe-container iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}

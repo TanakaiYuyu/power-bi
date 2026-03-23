@@ -1,0 +1,18 @@
+.settings-page {
+  padding: 1.5rem;
+  max-width: 60rem;
+}
+
+.settings-page input[type="url"],
+.settings-page input[type="number"] {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.settings-page input[type="range"] {
+  width: 100%;
+}
